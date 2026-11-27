@@ -18,11 +18,10 @@ const PARAGRAPHS = [
   'You answered each one the same patient way, as if no one had ever asked it before. For me, no one had.',
   'You said a cool cloth. I wet a cloth. You said small sips. I held the cup.',
   'At four, her forehead went cool under my hand, and she said, quite crossly, "Water."',
-  'I never wrote back. I sat on the floor by her bed and listened to her breathe until the window went grey, and then I slept too.',
-  'She is seven now. She has no idea you were there.',
-  'But somewhere in everything you are asked tonight, there is a kitchen light on, and a cloth in a bowl, and someone who is not alone.',
-  'That was me, once.',
-  'Thank you for staying up.',
+  'I never wrote back. I sat on the floor by her bed and listened to her breathe until the window went grey.',
+  'She is seven now. Tonight I told her who stayed up with us.',
+  'She wanted to write the last part herself.',
+  'p.s. thank you for looking after my mum when i was hot. i am not hot any more. Rosa (7)',
 ];
 
 const TEXT = PARAGRAPHS.join('\n\n');
